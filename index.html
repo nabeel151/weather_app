@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <div class="card">
+
+    <h1><i class="fa-solid fa-cloud "></i> Weather App</h1>
+
+    <div class="search">
+      <input type="text" id="city" placeholder="Enter city name">
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div class="weather-box">
+      <h2 id="cityName">--</h2>
+
+      <div class="temp">
+        <h1 id="temp">--°C</h1>
+      </div>
+
+      <p id="desc">Weather description</p>
+
+      <div class="details">
+        <div>
+          <h4>💧 Humidity</h4>
+          <p id="humidity">--%</p>
+        </div>
+
+        <div>
+          <h4>🌬️ Wind</h4>
+          <p id="wind">-- m/s</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
