@@ -6,6 +6,10 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  background-image: url('image/Sky-Field-Wallpaper-1920x1200-56936.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
 }
 
 /* Center App */
@@ -23,13 +27,14 @@ body {
   border-radius: 20px;
   width: 320px;
   text-align: center;
-  color: white;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  color: rgb(1, 0, 70);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
 }
 
 /* Title */
 .card h1 {
-  margin-bottom: 20px;
+  margin-bottom: 10px;
+  /* font-size: 20px; */
 }
 
 /* Search */
@@ -61,13 +66,25 @@ body {
   background: #005ed1;
 }
 
+#icon {
+  width: 80px;
+  margin: 10px 0;
+}
+
+.img{
+  display: flex;
+  align-content: center;
+  align-items: center;
+
+}
+
 /* Weather Box */
 .weather-box h2 {
   margin: 10px 0;
 }
 
 .temp h1 {
-  font-size: 50px;
+  font-size: 40px;
   margin: 10px 0;
 }
 
@@ -79,7 +96,7 @@ body {
 }
 
 .details div {
-  background: rgba(255,255,255,0.2);
+  background: rgba(255, 255, 255, 0.2);
   padding: 10px;
   border-radius: 10px;
   width: 45%;
